@@ -8,12 +8,12 @@ Lisboa, Portugal · [calhegasmorais.pt](https://calhegasmorais.pt/) · [eni.calh
 
 ## Map
 
-| Pillar | Role | Registry |
+| Pillar | Role | Location |
 |--------|------|----------|
-| **AMCM ENI** | Legal / operator entity | [`amcm-eni`](https://github.com/amcmorais/amcm-eni) |
-| **StrataMesh Laboratory** | Lab DLT R&D (not mainnet) | [`stratamesh-laboratory`](https://github.com/amcmorais/stratamesh-laboratory) |
-| **Calhegas Morais Node** | Reference Fog Node in Lisboa | [`calhegas-morais-node`](https://github.com/amcmorais/calhegas-morais-node) |
-| **stratamesh-core** | Open-source protocol core | [`stratamesh-core`](https://github.com/amcmorais/stratamesh-core) |
+| **StrataMesh Laboratory** | Lab DLT R&D (not mainnet) | [github.com/StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
+| **Protocol core** | DAG · Fog/Edge · STRATA | [StrataMesh-Laboratory/stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
+| **Calhegas Morais Node** | Reference Fog Node, Lisboa | [StrataMesh-Laboratory/calhegas-morais-node](https://github.com/StrataMesh-Laboratory/calhegas-morais-node) |
+| **AMCM ENI** | Operator entity | [`amcm-eni`](https://github.com/amcmorais/amcm-eni) |
 
 ## Holonic stack (lab)
 
@@ -29,8 +29,6 @@ STRATA emission via Proof of Contribution only. `#mint` emits · wallets circula
 ## Status
 
 Laboratory infrastructure. Not production mainnet. Not an investment offering.
-
-Wire protocol & threat model (lab): see `docs/WIRE-PROTOCOL-v1.md` and `docs/THREAT-MODEL-v1.md` in **stratamesh-core**.
 
 ```bash
 cd stratamesh-core/src && python3 protocol_benchmark.py
